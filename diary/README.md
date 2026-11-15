@@ -2,6 +2,7 @@
 
 ## Phase 8: Conversational
 
+- [Why Use a Self-Hosted AI Assistant?](pages/_page_2026111600-video_short) - 11/16/2026
 - [How nanobot is Better Than Hermes Agent](pages/_page_2026111500-video_short) - 11/15/2026
 - [openSUSE Handles a Hybrid Graphics Setup Just as Good!](pages/_page_2026111400-video_short) - 11/14/2026
 - [I Created a Muslim Prayer Dashboard with (Mostly) Repurposed Hardware](pages/_page_2026110900-video) - 11/09/2026
