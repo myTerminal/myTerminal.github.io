@@ -1,4 +1,4 @@
-# Would You Self-Hosted a Service You Heavily Depend On #SelfHosting #Computing #Shorts
+# Would You Self-Host a Service You Heavily Depend On #SelfHosting #Computing #Shorts
 
 > This article is a transcript of a video that you can watch by clicking the thumbnail below. Hence, certain statements may not make sense in this text form, and watching the video instead is recommended.
 
