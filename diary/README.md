@@ -2,6 +2,7 @@
 
 ## Phase 8: Conversational
 
+- [Pop!\_OS vs openSUSE on System76 Darter Pro](pages/_page_2026120400-video) - 12/04/2026
 - [System76 Darter Pro Reviewed by a ThinkPad Enjoyer](pages/_page_2026120100-video) - 12/01/2026
 - [Why Use a Self-Hosted AI Assistant?](pages/_page_2026111600-video_short) - 11/16/2026
 - [How nanobot is Better Than Hermes Agent](pages/_page_2026111500-video_short) - 11/15/2026
