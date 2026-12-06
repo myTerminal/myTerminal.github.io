@@ -1,13 +1,19 @@
 ## Summary
 
-With over sixteen years in software, my career is a blend of passion and expertise. Since beginning in the early 2000s, I've worked across a variety of platforms, tech stacks, and disciplines, spending the past decade dedicated to building dynamic web experiences with a focus on front-end technologies.
+I've been working with computers since the early 2000s, and professionally since 2009. I'm a Technical Architect who's focused on frontend-heavy distributed architectures, cross-platform modernization, and developer productivity. Over 17 years, I've shipped production applications across rich desktop clients, server-side enterprise systems, and modern web ecosystems.
 
-My approach to technology is fueled by curiosity, a forward-looking perspective, and a dedication to constant improvement. These qualities empower me to tackle challenges both within and beyond my primary expertise. I'm also deeply committed to mentoring and sharing knowledge, aiming to inspire both my team and the broader professional community.
+I design fault-tolerant, scalable web systems; serve as architectural liaison between executive stakeholders, product teams, and engineering squads from discovery through enterprise support; and lead technology evaluations, build-vs-buy assessments, and architectural roadmaps. I also define organization-wide standards, reference architectures, and governance models, while mentoring senior engineers and running technical competency rubrics and architectural assessments across hiring pipelines.
 
-## Being a Technology Enthusiast
+My approach is fueled by curiosity, a forward-looking perspective, and a dedication to constant improvement. I'm deeply committed to mentoring and sharing knowledge, aiming to inspire both my team and the broader professional community.
 
-For me, working with computers is more than just a job and rather, it's a genuine passion that extends beyond the office. My interest spans both software and hardware, leading me to regularly contribute to open-source projects and participate in online developer communities. I love experimenting with all kinds of machines, not just computers, enjoying the exploration and tinkering process.
+## Building in Public
 
-## Hobbies & Personal Life
+I contribute to open source and participate in online developer communities because I believe in building in public. I maintain 90+ public source projects on GitHub and GitLab under myTerminal, write books, and post technology-related videos on a few digital platforms. My personal stack leans toward Linux (Void, openSUSE), Emacs, Lisp, Rust, and other open technologies.
 
-Guided by a scientific and methodical approach, I bring a sense of order and sincerity to every aspect of my life. Outside of work, I enjoy optimizing workflows, tinkering with gadgets, and relaxing with role-playing and strategy video games. I also have a unique fascination for cars, particularly the art of driving manual. Through this mix of technical skills, organization, and diverse interests, I find fulfillment in both my personal and professional life.
+## Beyond the Screen
+
+Guided by a scientific and methodical approach, I bring order and sincerity to everything I do. Outside of work, I enjoy optimizing workflows, tinkering with hardware and gadgets, photography, G-Shock watches, and the craft of driving manual. I unwind with RPG, strategy, and racing games (Mass Effect, Metro, Fallout, Dead Space, Assetto Corsa Rally, Dirt Rally, XCOM, etc.).
+
+## Islam
+
+Islam is an important part of my life, and it shapes how I approach my work and everything else I do.
