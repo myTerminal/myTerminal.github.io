@@ -1,1 +1,1 @@
-Organize, Optimize, Document
+Decouple, Simplify, Document
