@@ -2,6 +2,7 @@
 
 ## Phase 8: Conversational
 
+- [I Cancelled my Order for Unihertz Titan 2 Elite Pro](pages/_page_2026121000-video_short) - 12/10/2026
 - [Pop!\_OS vs openSUSE on System76 Darter Pro](pages/_page_2026120400-video) - 12/04/2026
 - [System76 Darter Pro Reviewed by a ThinkPad Enjoyer](pages/_page_2026120100-video) - 12/01/2026
 - [Why Use a Self-Hosted AI Assistant?](pages/_page_2026111600-video_short) - 11/16/2026
