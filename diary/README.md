@@ -2,6 +2,7 @@
 
 ## Phase 8: Conversational
 
+- [I Tried a Toshiba Netbook in 2026](pages/_page_2026121900-video) - 12/19/2026
 - [Emacs as My Portable User Space Across Operating Platforms ft super-emacs (EmacsConf 2026)](pages/_page_2026121500-video) - 12/15/2026
 - [I Cancelled my Order for Unihertz Titan 2 Elite Pro](pages/_page_2026121000-video_short) - 12/10/2026
 - [Pop!\_OS vs openSUSE on System76 Darter Pro](pages/_page_2026120400-video) - 12/04/2026
